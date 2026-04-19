@@ -4,7 +4,7 @@ import numpy as np
 import os
 import json
 import pandas as pd
-from tensorflow.keras.models import load_model
+from keras.models import load_model
 from collections import deque, Counter
 import time
 
